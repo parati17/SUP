@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para mi capi ❤️🐝</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="sparkles" aria-hidden="true"></div>
+
+<!-- REPRODUCTOR DE MÚSICA ARRASTRABLE -->
+<div class="music-player" id="musicPlayer">
+
+  <div class="drag-handle" id="dragHandle">
+    <span>✥ MUEVE MI MÚSICA ✥</span>
+  </div>
+
+  <div class="album-cover">
+    <img
+      src="https://raw.githubusercontent.com/sinai1617e8q8w/Musica/27a30d4d1ba88fae70b1d933a844a22f75a881f5/IMG-20261214-WA0213.jpg"
+      alt="Nuestra fotografía">
+  </div>
+
+  <div class="player-title">
+    <span>ALL OF ME</span>
+    <span class="music-heart">♡</span>
+  </div>
+
+  <audio id="musica" preload="metadata">
+    <source
+      src="https://raw.githubusercontent.com/sinai1617e8q8w/Musica/10744d2aa3bf44c62dac25c2c6ef9697f78c8ada/John%20Legend%20-%20All%20of%20Me%20(Lyrics)(MP3_160K).mp3"
+      type="audio/mpeg">
+  </audio>
+
+  <div class="music-timeline">
+    <input type="range" id="musicProgress" min="0" max="100" value="0">
+    <div class="time-labels">
+      <span id="currentTime">0:00</span>
+      <span id="duration">0:00</span>
+    </div>
+  </div>
+
+  <div class="music-controls">
+    <button id="previousTrack" type="button" aria-label="Volver al inicio">◀◀</button>
+    <button id="playMusic" type="button" aria-label="Reproducir">▶</button>
+    <button id="nextTrack" type="button" aria-label="Ir al final">▶▶</button>
+  </div>
+
+  <div class="volume-area">
+    <span>♪</span>
+    <input type="range" id="volumeControl" min="0" max="1" step="0.05" value="1">
+    <span>♫</span>
+  </div>
+</div>
+
+<!-- PÁGINA 1: PORTADA -->
+<section class="page active" id="page1">
+  <div class="decor decor-top">🌼　🐝　🌼</div>
+  <p class="eyebrow">Un pequeño regalo para ti</p>
+  <h1>Para mi capi</h1>
+
+  <div class="gift-area">
+    <div class="gift" id="gift" aria-label="Regalo cerrado">
+      <div class="gift-lid"></div>
+      <div class="gift-bow"></div>
+      <div class="gift-box"><span>♡</span></div>
+    </div>
+  </div>
+
+  <p class="hint">Ingresa el código para abrir tu regalo</p>
+
+  <div class="code-row">
+    <input id="giftCode" type="password" inputmode="numeric"
+      maxlength="6" placeholder="Código de 6 números"
+      aria-label="Código del regalo">
+    <button class="primary" id="openGift" type="button">Abrir regalo</button>
+  </div>
+
+  <p class="error" id="codeError" aria-live="polite"></p>
+  <div class="sum">Sum</div>
+  <div class="decor decor-bottom">🌼　♡　🌼</div>
+</section>
+
+<!-- PÁGINA 2: CARTA -->
+<section class="page" id="page2">
+  <p class="eyebrow">Una carta para ti</p>
+  <h2>CARTA DE LOS CUATRO MESES</h2>
+
+  <article class="letter">
+    <p>Felices 4 meses, mi Capi...</p>
+    <p>Quería hacerlo diferente, ¿y por qué no aprovechar mis conocimientos de computación? JSJSJS.</p>
+    <p>¡Qué rápido pasa el tiempo! Qué bonito es este amor, qué bonito es este sentimiento que aún haces latir tan rápido mi corazón.</p>
+    <p>Gracias por amarme, gracias por seguir aquí, gracias por ser tú. Por seguir siendo esa chica de la que me enamoré: tan espontánea, tan única, con unos ojos tan hermosos y unos labios tan carnosos, con un corazón tan apasionado, pero tan frágil a la vez.</p>
+    <p>Me encantas tanto y siempre me encantarás. Sos una chica extraordinaria y siempre lo serás.</p>
+    <p>Te amo tanto, Yolysmar, y siempre te voy a amar...</p>
+  </article>
+
+  <h3 class="question-title">¿Quieres seguir?</h3>
+
+  <div class="choice-row">
+    <button class="primary" id="yesButton" type="button">SÍ</button>
+    <button class="secondary" id="noButton" type="button">NO</button>
+  </div>
+
+  <p class="error" id="noError" aria-live="polite"></p>
+  <div class="cry-bee" id="cryBee" hidden>🐝💧</div>
+</section>
+
+<!-- PÁGINA 3: RECUERDOS -->
+<section class="page" id="page3">
+  <p class="eyebrow">Un recorrido por nuestro amor</p>
+  <h2>Nuestros cuatro meses juntas</h2>
+
+  <div class="memory-card">
+    <h3>Primer mes</h3>
+    <div class="photo-grid two">
+      <img src="https://raw.githubusercontent.com/sinai1617e8q8w/Musica/e26576d893e322499fcdeff0324859a20aa8cf19/20260917_174928.jpg" alt="Recuerdo del primer mes, fotografía uno">
+      <img src="https://raw.githubusercontent.com/sinai1617e8q8w/Musica/e26576d893e322499fcdeff0324859a20aa8cf19/20260917_174935.jpg" alt="Recuerdo del primer mes, fotografía dos">
+    </div>
+    <p>Nuestro primer mes juntas... Aún no me creía que era tu novia, pero estaba tan feliz de tenerte. El cielo siempre tan lindo, y aún más especial cuando tenemos un día especial. Aunque contigo todos los días son especiales. 💙</p>
+  </div>
+
+  <div class="memory-card">
+    <h3>Segundo mes</h3>
+    <div class="photo-grid four">
+      <img src="https://raw.githubusercontent.com/sinai1617e8q8w/Musica/9566ed3c793f6dc41dee2768084ca20e702267be/IMG-20260930-WA0212.jpg" alt="Recuerdo del segundo mes, fotografía uno">
+      <img src="https://raw.githubusercontent.com/sinai1617e8q8w/Musica/9566ed3c793f6dc41dee2768084ca20e702267be/IMG-20260930-WA0215.jpg" alt="Recuerdo del segundo mes, fotografía dos">
+      <img src="https://raw.githubusercontent.com/sinai1617e8q8w/Musica/9566ed3c793f6dc41dee2768084ca20e702267be/IMG_20261007_214825_223.webp" alt="Recuerdo del segundo mes, fotografía tres">
+      <img src="https://raw.githubusercontent.com/sinai1617e8q8w/Musica/9566ed3c793f6dc41dee2768084ca20e702267be/Screenshot_20261018_203125_Minecraft.jpg" alt="Recuerdo del segundo mes, fotografía cuatro">
+    </div>
+    <p>Nuestro segundo mes juntas... No tenemos fotos de ese día, pero me pude dar cuenta de lo afortunada que soy de tenerte. Tus ojos, tu carisma, tu amor por los animales y tu sonrisa me demostraron cuánto me amas y me hicieron querer aún más quedarme siempre contigo. 💛</p>
+  </div>
+
+  <div class="memory-card">
+    <h3>Tercer mes</h3>
+    <div class="photo-grid three">
+      <img src="https://raw.githubusercontent.com/sinai1617e8q8w/Musica/9566ed3c793f6dc41dee2768084ca20e702267be/IMG-20261114-WA0209.jpg" alt="Recuerdo del tercer mes, fotografía uno">
+      <img src="https://raw.githubusercontent.com/sinai1617e8q8w/Musica/9566ed3c793f6dc41dee2768084ca20e702267be/IMG-20261114-WA0221.jpg" alt="Recuerdo del tercer mes, fotografía dos">
+      <img src="https://raw.githubusercontent.com/sinai1617e8q8w/Musica/9566ed3c793f6dc41dee2768084ca20e702267be/IMG-20261121-WA0598.jpg" alt="Recuerdo del tercer mes, fotografía tres">
+    </div>
+    <p>Nuestro tercer mes juntas... Tampoco tenemos fotos de ese día, pero tuvimos una salida muy especial. ¡Qué hermosa te veías! Sos tan hermosa. Te amo tal cual como sos y no cambiaría nada de ti. 💛</p>
+  </div>
+
+  <div class="memory-card final-memory">
+    <h3>Cuarto mes</h3>
+    <p>Felices 4 meses, mi vida. Por crear más momentos juntas, solo tú y yo, yo y tú.</p>
+  </div>
+
+  <button class="primary next-button" data-next="page4" type="button">Siguiente</button>
+</section>
+
+<!-- PÁGINA 4: FOTOGRAFÍAS FAVORITAS -->
+<section class="page" id="page4">
+  <p class="eyebrow">Mis favoritas</p>
+  <h2>Las fotos que más me encantan de ti</h2>
+
+  <div class="favorite-gallery">
+    <img src="https://raw.githubusercontent.com/sinai1617e8q8w/Musica/e26576d893e322499fcdeff0324859a20aa8cf19/20260722_163041.jpg" alt="Una de mis fotos favoritas de ti, primera">
+    <img src="https://raw.githubusercontent.com/sinai1617e8q8w/Musica/9566ed3c793f6dc41dee2768084ca20e702267be/IMG-20261118-WA0404.jpg" alt="Una de mis fotos favoritas de ti, segunda">
+    <img src="https://raw.githubusercontent.com/sinai1617e8q8w/Musica/9566ed3c793f6dc41dee2768084ca20e702267be/IMG_20260903_075557.jpg" alt="Una de mis fotos favoritas de ti, tercera">
+  </div>
+
+  <button class="primary next-button" data-next="page5" type="button">Siguiente</button>
+</section>
+
+<!-- PÁGINA 5: PREGUNTAS -->
+<section class="page" id="page5">
+  <p class="eyebrow">A ver cuánto sabes</p>
+  <h2>JUEGO DE PREGUNTAS</h2>
+  <p class="subtitle">Responde verdadero o falso.</p>
+
+  <div class="quiz-card">
+    <p class="quiz-count" id="quizCount">Pregunta 1 de 18</p>
+    <h3 id="quizQuestion">¿Mi novia es la chica más hermosa del mundo?</h3>
+
+    <div class="choice-row">
+      <button class="primary answer-button" data-answer="true" type="button">Verdadero</button>
+      <button class="secondary answer-button" data-answer="false" type="button">Falso</button>
+    </div>
+
+    <p class="error" id="quizError" aria-live="polite"></p>
+    <div class="cry-bee" id="quizBee" hidden>🐝💧</div>
+    <p class="success" id="quizSuccess" aria-live="polite"></p>
+
+    <button class="primary" id="retryQuestion" type="button" hidden>Intentar de nuevo</button>
+    <button class="primary" id="nextQuestion" type="button" hidden>Siguiente pregunta</button>
+  </div>
+</section>
+
+<!-- PÁGINA 6: LAS ABEJITAS -->
+<section class="page" id="page6">
+  <p class="eyebrow">Un pequeño jardín escondido</p>
+  <h2>ENCUENTRA LAS ABEJITAS</h2>
+  <p class="subtitle">Encuentra las 8 abejitas escondidas. Juntas representan el número 17.</p>
+
+  <div class="garden" id="garden">
+    <span class="flower flower-one">🌼</span>
+    <span class="flower flower-two">🌷</span>
+    <span class="flower flower-three">🌼</span>
+    <span class="flower flower-four">🌷</span>
+    <span class="flower flower-five">🌼</span>
+
+    <button class="bee bee-mother" type="button" aria-label="Abeja madre" data-bee="0">🐝</button>
+    <button class="bee bee-small bee-1" type="button" aria-label="Abejita uno" data-bee="1">🐝</button>
+    <button class="bee bee-small bee-2" type="button" aria-label="Abejita dos" data-bee="2">🐝</button>
+    <button class="bee bee-small bee-3" type="button" aria-label="Abejita tres" data-bee="3">🐝</button>
+    <button class="bee bee-small bee-4" type="button" aria-label="Abejita cuatro" data-bee="4">🐝</button>
+    <button class="bee bee-small bee-5" type="button" aria-label="Abejita cinco" data-bee="5">🐝</button>
+    <button class="bee bee-small bee-6" type="button" aria-label="Abejita seis" data-bee="6">🐝</button>
+    <button class="bee bee-small bee-7" type="button" aria-label="Abejita siete" data-bee="7">🐝</button>
+
+    <span class="garden-obstacle leaf-one">🍃</span>
+    <span class="garden-obstacle leaf-two">🌿</span>
+    <span class="garden-obstacle leaf-three">🍀</span>
+    <span class="garden-obstacle leaf-four">🌱</span>
+    <span class="garden-obstacle leaf-five">🍃</span>
+    <span class="garden-obstacle flower-six">🌻</span>
+    <span class="garden-obstacle flower-seven">🌸</span>
+    <span class="garden-obstacle flower-eight">🌼</span>
+    <span class="garden-obstacle branch-one">🌿</span>
+    <span class="garden-obstacle branch-two">🌾</span>
+    <span class="garden-obstacle branch-three">🍂</span>
+    <span class="garden-obstacle mushroom-one">🍄</span>
+    <span class="garden-obstacle mushroom-two">🪨</span>
+    <span class="garden-obstacle butterfly-one">🦋</span>
+    <span class="garden-obstacle butterfly-two">🦋</span>
+    <span class="garden-obstacle grass-one">🌾</span>
+    <span class="garden-obstacle grass-two">🌿</span>
+    <span class="garden-obstacle grass-three">🌱</span>
+  </div>
+
+  <p class="bee-progress" id="beeProgress">Abejitas encontradas: 0 de 8</p>
+
+  <div class="phrase-box" id="phraseBox" aria-live="polite">
+    Toca las abejitas para descubrir nuestro mensaje. Cuando encuentres las ocho, aparecerá una sorpresa. 💛
+  </div>
+
+  <button class="primary" id="finishGarden" type="button" hidden>Continuar</button>
+</section>
+
+<!-- PÁGINA 7: SOBRE Y SORPRESA FINAL -->
+<section class="page last-page" id="page7">
+  <p class="eyebrow">Y un último detalle...</p>
+  <h2>Una última sorpresa para ti</h2>
+
+  <div class="final-garden">
+    <div class="final-bee" id="finalBee">🐝</div>
+
+    <button class="envelope" id="envelope" type="button"
+      aria-label="Reproducir nuevamente la sorpresa">
+      <div class="envelope-letter">♡</div>
+      <div class="envelope-back"></div>
+      <div class="envelope-front"></div>
+      <div class="envelope-flap"></div>
+      <div class="envelope-heart">♡</div>
+    </button>
+  </div>
+
+  <p class="envelope-hint" id="envelopeHint">
+    La abejita tiene una última sorpresa para ti... 💛
+  </p>
+
+  <div class="video-modal" id="videoModal" hidden>
+    <div class="video-card">
+      <button class="close-video" id="closeVideo" type="button">✕</button>
+      <p class="video-title">Para mi amor ❤️</p>
+
+      <video id="surpriseVideo" controls playsinline preload="metadata">
+        <source
+          src="https://raw.githubusercontent.com/sinai1617e8q8w/Musica/97718992f517fb5409f715b6e30a892a5a70c6c2/2026-12-15-023817138.mp4"
+          type="video/mp4">
+      </video>
+
+      <p class="video-footer">Te amo, mi capi. 💛</p>
+    </div>
+  </div>
+
+  <p class="final-message" id="finalMessage">
+    Mi dulce amor, que nuestra historia siga llenándose de momentos hermosos.
+  </p>
+
+  <div class="infinity">∞</div>
+
+  <p class="closing-message">
+    Gracias por seguir estando conmigo, te amo mi amor y siempre te amare.
+  </p>
+
+  <div class="restart-section">
+    <p class="restart-title">Nuestro amor, siempre. ❤️</p>
+
+    <img
+      class="restart-photo"
+      src="https://raw.githubusercontent.com/sinai1617e8q8w/Musica/25f70150e63c33c65ec72be02c32f0d00dcbdac1/InShot_20251207_090932981.jpg"
+      alt="Nuestro recuerdo especial">
+
+    <p class="restart-text">
+      Y si pudiera volver a comenzar, volvería a elegirte a ti. 🐝
+    </p>
+
+    <button class="primary restart-button" id="restartButton" type="button">
+      ↻ VOLVER A INICIAR
+    </button>
+  </div>
+</section>
+
+<!-- VISOR PARA AMPLIAR TODAS LAS FOTOGRAFÍAS -->
+<div class="image-viewer" id="imageViewer" hidden>
+  <button id="closeImageViewer" type="button" aria-label="Cerrar fotografía">✕</button>
+  <img id="expandedImage" src="" alt="Fotografía ampliada">
+</div>
+
+<!-- IMPORTANTE: CONECTAR EL JAVASCRIPT -->
+<script src="script.js"></script>
+</body>
+</html>
